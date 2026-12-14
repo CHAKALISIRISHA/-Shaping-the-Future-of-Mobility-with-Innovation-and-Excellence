@@ -1,7 +1,6 @@
-# WhatsNext Vision Motors — Salesforce CRM Project
+# WhatsNext Vision Motors: Shaping the Future of Mobility with Innovation and Excellence— Salesforce CRM Project
 
-> **Project type:** Individual Salesforce CRM project  
-> **Industry:** Automotive  
+> **Project type:** Individual Salesforce CRM project   
 > **Platform:** Salesforce Lightning / Salesforce CRM
 
 ## 1. Project Overview
@@ -106,7 +105,7 @@ This project is intended to run in a Salesforce Developer Edition or another Sal
 8. Review the order status and confirm that scheduled processing works as expected.
 9. Test the configured test-drive reminders and service-request process.
 
-**Deployment note:** Add your actual metadata files, Apex classes, triggers, flows, and any required configuration to this repository before using it as a deployment source. The exact deployment steps depend on how your Salesforce project was exported.
+**Deployment note: Apex classes, triggers, flows, and any required configuration to this repository before using it as a deployment source. The exact deployment steps depend on how your Salesforce project was exported.
 
 ## 9. Testing Checklist
 
@@ -120,16 +119,8 @@ This project is intended to run in a Salesforce Developer Edition or another Sal
 - [ ] Test-drive reminder notifications work.
 - [ ] Service requests can be tracked.
 
-## 10. Project Links
+## 10. Repository Contents
 
-- **Demo video:** `ADD_YOUR_DEMO_VIDEO_LINK_HERE`
-- **Salesforce project / workspace:** `ADD_LINK_IF_AVAILABLE`
-
-## 11. Repository Contents
-
-Add your actual Salesforce source files to the repository. A typical Salesforce DX project may use a structure like:
-
-```text
 WhatsNext-Vision-Motors/
 ├── README.md
 ├── force-app/
@@ -141,11 +132,8 @@ WhatsNext-Vision-Motors/
 │           ├── triggers/
 │           └── flows/
 └── sfdx-project.json
-```
 
-Only include folders and files that exist in your exported project. Do not upload passwords, access tokens, session IDs, private customer data, or other credentials.
-
-## 12. Expected Benefits
+## 11. Expected Benefits
 
 - A more organized vehicle and dealer information system.
 - Fewer invalid orders caused by unavailable stock.
@@ -154,9 +142,9 @@ Only include folders and files that exist in your exported project. Do not uploa
 - Reduced repetitive administrative work.
 - Better visibility into customer orders, test drives, and service requests.
 
-## 13. Author
+## 12. Author
 
 **Project:** WhatsNext Vision Motors — Salesforce CRM Implementation  
 **Project type:** Individual  
-**Author:** Add your name here  
-**Year:** Add your project year here
+**Author:** Chakali Sirisha
+**Year:** 2026
